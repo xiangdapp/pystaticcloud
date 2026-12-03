@@ -31,16 +31,40 @@ void factorial_sum() {
     (void)acc;
 }
 
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
 extern "C" int bright_signal();
-extern "C" void lucid_cove();
-extern "C" void gentle_boulder();
+extern "C" void frost_canyon();
+extern "C" void subtle_quartz();
+extern "C" void subtle_crescent();
+extern "C" void subtle_signal();
 
 int main() {
     triangular_number();
     binomial_small();
     fibonacci_step();
     factorial_sum();
-    lucid_cove();
-    gentle_boulder();
+    midpoint_value();
+    vector_max();
+    frost_canyon();
+    subtle_quartz();
+    subtle_crescent();
+    subtle_signal();
     return bright_signal();
 }
